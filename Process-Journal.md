@@ -10,5 +10,6 @@ I finally finished the Greyboxing! It took even more time than I thought because
 ##### Log Date: 10/15/2020
 These are the Youtube preview and video links for the Quake greyboxing map. I went for an open map derived from my top down image and of the training ground in Call of Duty: Black Ops 3. It's a start, but I'm interested in how I can include balanced verticality to the map so there can be play in different planes of the map.
 ![Youtube preview](https://yt-embed.herokuapp.com/embed?v=gmVUw1SZBjI)
-![Youtube video(https://youtu.be/gmVUw1SZBjI)
+
+![Youtube video](https://youtu.be/gmVUw1SZBjI)
 
