@@ -29,4 +29,18 @@ I didn't have much of a direction going with what I was doing before. Looking ba
 ![Before](https://user-images.githubusercontent.com/55363044/96858755-51e1d700-1426-11eb-8233-1cf9e687f303.png)
 ![After](https://user-images.githubusercontent.com/55363044/96859600-4ba02a80-1427-11eb-9ed1-99580db0dc01.png)
 
+######### Log Date: 10/23/2020
+
+Tried to get playtests in but ept crashing. FOund out entiites had empty properties and moving platforms were not working.
+
+########## Log Date: 10/24/2020
+
+Loooking over the playtests, before and after mentioned focal points, both said the map felt big. Thinking about adding lava
+
+########### Log Date: 10/25/2020
+
+Texture and lighting started
+
+
+
 
