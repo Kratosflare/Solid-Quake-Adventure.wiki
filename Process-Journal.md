@@ -39,7 +39,7 @@ Loooking over the playtests, before and after mentioned focal points, both said 
 
 ########### Log Date: 10/25/2020
 
-Texture and lighting started
+Texture and lighting started. Found a sneaky path corner by making a new one, selecting it, booting up the console window to find the hidden one's coordinates, change the selected one to those coordinates, and then focused it on the new coordinates to find both! pretty smart of an idea I came up with. THey were way off of the map. Beyond my scope.
 
 
 
