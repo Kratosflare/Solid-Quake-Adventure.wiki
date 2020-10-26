@@ -11,7 +11,7 @@ I finally finished the Greyboxing! It took even more time than I thought because
 These are the Youtube preview and video links for the Quake greyboxing map. I went for an open map derived from my top down image and of the training ground in Call of Duty: Black Ops 3. It's a start, but I'm interested in how I can include balanced verticality to the map so there can be play in different planes of the map.
 ![Youtube preview](https://yt-embed.herokuapp.com/embed?v=gmVUw1SZBjI)
 
-![Youtube video](https://youtu.be/gmVUw1SZBjI)
+Youtube video(https://youtu.be/gmVUw1SZBjI)
 
 # Log Date: 10/17/2020
 I'm reviewing the feedback from playtests that were understandably reasonable. Most of them favored a mechanic from a weapon to be implemented in the level. I mostly centered the  form to talk about the main aspects of the map such as the sheer size of it and platforms it had. One of the intriguing pieces of data I've gotten were different ideas to improve the game to develop a certain theme. It was exactly what I was hoping for since I couldn't wrap my head on how I could make the map engaging if it's huge. From what I gather, I didn't have much a specific theme in general in my map. One of the responses though it was a rush job because a lot of its elements didn't make sense. Nothing was necessarily connected. In addition, while I was playing with them, I found out the range for the weapons are nearly unlimited! The players could snipe other players with a shotgun! That seemed obviously unfair, especially when they get constantly ambushed by them. Based on that, I definitely need to make the overall map smaller. That way, the long views of player will be reduced.
