@@ -41,6 +41,8 @@ Loooking over the playtests, before and after mentioned focal points, both said 
 
 Texture and lighting started. Found a sneaky path corner by making a new one, selecting it, booting up the console window to find the hidden one's coordinates, change the selected one to those coordinates, and then focused it on the new coordinates to find both! pretty smart of an idea I came up with. THey were way off of the map. Beyond my scope.
 
+# Log Date: 10/27/2020
 
+The amount of texture and lighting may be more than I expected because of the size of the map. That's been the overlaying topic for the past few playtests, that it's too big. Actually now that I think of it, it might not be too big, but it feels big because the height is immense to the characters and they can barely find each other there. Maybe I could explore my tunneling idea I had where there were 4 tunnels that each player goes through to get to the main play area.
 
 
