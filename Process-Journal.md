@@ -45,4 +45,8 @@ Texture and lighting started. Found a sneaky path corner by making a new one, se
 
 The amount of texture and lighting may be more than I expected because of the size of the map. That's been the overlaying topic for the past few playtests, that it's too big. Actually now that I think of it, it might not be too big, but it feels big because the height is immense to the characters and they can barely find each other there. Maybe I could explore my tunneling idea I had where there were 4 tunnels that each player goes through to get to the main play area.
 
+# Log Date: 10/28/2020
+Lighting is hard.
 
+# Log Date: 10/29/2020
+Removed lighting that was blocked
