@@ -31,22 +31,25 @@ I didn't have much of a direction going with what I was doing before. Looking ba
 
 # Log Date: 10/23/2020
 
-Tried to get playtests in but ept crashing. FOund out entiites had empty properties and moving platforms were not working.
+I tried to get playtests in but kept crashing. Found out entities had empty properties and moving platforms were not working. The platforms were the problem because they didn't have
 
 # Log Date: 10/24/2020
 
-Loooking over the playtests, before and after mentioned focal points, both said the map felt big. Thinking about adding lava
+I'm looking over the playtests. Both surveys before and after a few days mentioned focal points, and both said the map felt big. I'm thinking about adding lava to fix this.
 
 # Log Date: 10/25/2020
 
-Texture and lighting started. Found a sneaky path corner by making a new one, selecting it, booting up the console window to find the hidden one's coordinates, change the selected one to those coordinates, and then focused it on the new coordinates to find both! pretty smart of an idea I came up with. THey were way off of the map. Beyond my scope.
+Texture and lighting started. Found a sneaky path corner by making a new one, selecting it, booting up the console window to find the hidden one's coordinates, change the selected one to those coordinates, and then focused it on the new coordinates to find both! pretty smart of an idea I came up with. They were way off of the map. Beyond my scope.
 
 # Log Date: 10/27/2020
 
 The amount of texture and lighting may be more than I expected because of the size of the map. That's been the overlaying topic for the past few playtests, that it's too big. Actually now that I think of it, it might not be too big, but it feels big because the height is immense to the characters and they can barely find each other there. Maybe I could explore my tunneling idea I had where there were 4 tunnels that each player goes through to get to the main play area.
 
 # Log Date: 10/28/2020
-Lighting is hard.
+Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart, especially the focal point.
 
 # Log Date: 10/29/2020
-Removed lighting that was blocked
+Removed lighting that was blocked.
+
+#Log Date: ????
+I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it.
