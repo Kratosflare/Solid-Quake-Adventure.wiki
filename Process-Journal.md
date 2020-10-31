@@ -47,6 +47,7 @@ The amount of texture and lighting may be more than I expected because of the si
 
 # Log Date: 10/28/2020
 Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart, especially the focal point.
+![ominous](https://user-images.githubusercontent.com/55363044/97791669-e70d6a00-1ba2-11eb-8f88-435d051c0d75.png)
 
 # Log Date: 10/29/2020
 Removed lighting that was blocked.
