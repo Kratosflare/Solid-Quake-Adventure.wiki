@@ -51,5 +51,5 @@ Lighting is hard apparently. Every time I added a light, I had to add another on
 # Log Date: 10/29/2020
 Removed lighting that was blocked.
 
-#Log Date: 10/30/2020
+# Log Date: 10/30/2020
 I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it.
