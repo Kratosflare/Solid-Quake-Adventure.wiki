@@ -46,7 +46,7 @@ I started adding Texture and lighting. Doing so, I was able to find a sneaky pat
 The amount of texture and lighting may be more than I expected because of the size of the map. That's been the overlaying topic for the past few playtests, that it's too big. Actually now that I think of it, it might not be too big, but it feels big to the players because the height is immense to them and can barely find each other. Maybe I could explore my tunneling idea I had where there were 4 tunnels that each player goes through to get to the main play area.
 
 # Log Date: 10/28/2020
-Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart, especially the focal point. I also manipulated some of the lighting to emphasize dangerous areas such as the lava having a sharply dark and ominous.
+Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart. I also manipulated some of the lighting to emphasize dangerous areas such as the lava having a sharply dark and ominous.
 ![ominous](https://user-images.githubusercontent.com/55363044/97791669-e70d6a00-1ba2-11eb-8f88-435d051c0d75.png)
 
 # Log Date: 10/29/2020
@@ -54,3 +54,5 @@ I removed some lighting that was blocked by the brushes and overall finished the
 
 # Log Date: 10/30/2020
 I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it.
+Video
+https://youtu.be/eoJuWwsxaw4
