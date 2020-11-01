@@ -1,5 +1,5 @@
 # Log Date: 10/6/2020
-Kind of started a bit late due to classes, but I have an idea in mind. Remember the Gun game mode in the Call of Duty games? Those were fun when you're not on the receiving end. That could be  a really simple an easy premise to do this project on. I'll take it! Now all I need is a level
+Kind of started a bit late due to classes, but I have an idea in mind. Remember the Gun game mode in the Call of Duty games? Those were fun when you're not on the receiving end. That could be  a really simple an easy premise to do this project on. I'll take it! Now all I need is a level.
 # Log Date: 10/7/2020
 Still kind of late to do this at almost 10:00 pm at night. Along with other classes, I may not have time to think this one out thoroughly and have to go with the first one that pops into my head. From the Overwatch map it's polygonal, but irregular so the spawn locations won't be camped that much. I'll stick with the polygonal format and keep it a bit symmetrical for easier work purposes. I already know after saying that it needs to change real soon.
 ![Level Layout](https://github.com/RWTH-EBC/AixLib/issues/1015#issue-717224166)
@@ -14,7 +14,7 @@ These are the Youtube preview and video links for the Quake greyboxing map. I we
 Youtube video(https://youtu.be/gmVUw1SZBjI)
 
 # Log Date: 10/17/2020
-I'm reviewing the feedback from playtests that were understandably reasonable. Most of them favored a mechanic from a weapon to be implemented in the level. I mostly centered the  form to talk about the main aspects of the map such as the sheer size of it and platforms it had. One of the intriguing pieces of data I've gotten were different ideas to improve the game to develop a certain theme. It was exactly what I was hoping for since I couldn't wrap my head on how I could make the map engaging if it's huge. From what I gather, I didn't have much a specific theme in general in my map. One of the responses though it was a rush job because a lot of its elements didn't make sense. Nothing was necessarily connected. In addition, while I was playing with them, I found out the range for the weapons are nearly unlimited! The players could snipe other players with a shotgun! That seemed obviously unfair, especially when they get constantly ambushed by them. Based on that, I definitely need to make the overall map smaller. That way, the long views of player will be reduced.
+I'm reviewing the feedback from playtests that were understandably reasonable. Most of them favored a mechanic from a weapon to be implemented in the level. I mostly centered the form to talk about the main aspects of the map such as the sheer size of it and platforms it had. One of the intriguing pieces of data I've gotten were different ideas to improve the game to develop a certain theme. It was exactly what I was hoping for since I couldn't wrap my head on how I could make the map engaging if it's huge. From what I gather, I didn't have much a specific theme in general in my map. One of the responses though it was a rush job because a lot of its elements didn't make sense. Nothing was necessarily connected. In addition, while I was playing with them, I found out the range for the weapons are nearly unlimited! The players could snipe other players with a shotgun! That seemed obviously unfair, especially when they get constantly ambushed by them. Based on that, I definitely need to make the overall map smaller. That way, the long views of player will be reduced.
 ![image](https://user-images.githubusercontent.com/55363044/96831282-614f2900-1402-11eb-8e03-5559e2204e09.png)
 
 # Log Date: 10/19/2020
@@ -31,26 +31,26 @@ I didn't have much of a direction going with what I was doing before. Looking ba
 
 # Log Date: 10/23/2020
 
-I tried to get playtests in but kept crashing. Found out entities had empty properties and moving platforms were not working. The platforms were the problem because they didn't have
+I tried to get playtests in but the map kept crashing. I Found out some entities had empty properties and the moving platforms were not working. The platforms were the problem because they didn't have a target to start moving to.
 
 # Log Date: 10/24/2020
 
-I'm looking over the playtests. Both surveys before and after a few days mentioned focal points, and both said the map felt big. I'm thinking about adding lava to fix this.
+I'm currently looking over the playtests. Both surveys from before and after a few days mentioned focal points and said the map felt big. I'm thinking about adding lava to fix this. That way it provides a restriction for where the player can go while still retaining its size. I'm going to remember that for later.
 
 # Log Date: 10/25/2020
 
-Texture and lighting started. Found a sneaky path corner by making a new one, selecting it, booting up the console window to find the hidden one's coordinates, change the selected one to those coordinates, and then focused it on the new coordinates to find both! pretty smart of an idea I came up with. They were way off of the map. Beyond my scope.
+I started adding Texture and lighting. Doing so, I was able to find a sneaky path corner that crashes my game by making a new one, selecting it, booting up the console window to find the hidden one's coordinates, and changing the selected one to those coordinates. Then I focused it on the new coordinates and found both! pretty smart of an idea I came up with. Good thing too because they were way off of the map. Beyond my scope.
 
 # Log Date: 10/27/2020
 
-The amount of texture and lighting may be more than I expected because of the size of the map. That's been the overlaying topic for the past few playtests, that it's too big. Actually now that I think of it, it might not be too big, but it feels big because the height is immense to the characters and they can barely find each other there. Maybe I could explore my tunneling idea I had where there were 4 tunnels that each player goes through to get to the main play area.
+The amount of texture and lighting may be more than I expected because of the size of the map. That's been the overlaying topic for the past few playtests, that it's too big. Actually now that I think of it, it might not be too big, but it feels big to the players because the height is immense to them and can barely find each other. Maybe I could explore my tunneling idea I had where there were 4 tunnels that each player goes through to get to the main play area.
 
 # Log Date: 10/28/2020
-Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart, especially the focal point.
+Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart, especially the focal point. I also manipulated some of the lighting to emphasize dangerous areas such as the lava having a sharply dark and ominous.
 ![ominous](https://user-images.githubusercontent.com/55363044/97791669-e70d6a00-1ba2-11eb-8f88-435d051c0d75.png)
 
 # Log Date: 10/29/2020
-Removed lighting that was blocked.
+I removed some lighting that was blocked by the brushes and overall finished the lighting finally. The playtests started to get the 
 
 # Log Date: 10/30/2020
 I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it.
