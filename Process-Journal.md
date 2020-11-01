@@ -31,7 +31,7 @@ I didn't have much of a direction going with what I was doing before. Looking ba
 
 # Log Date: 10/23/2020
 
-I tried to get playtests in but the map kept crashing. I Found out some entities had empty properties and the moving platforms were not working. The platforms were the problem because they didn't have a target to start moving to.
+I tried to get playtests in but the map kept crashing. I found out some entities had empty properties and the moving platforms were not working. The platforms were the problem because they didn't have a target to start moving to.
 
 # Log Date: 10/24/2020
 
@@ -46,14 +46,16 @@ I started adding Texture and lighting. Doing so, I was able to find a sneaky pat
 The amount of texture and lighting may be more than I expected because of the size of the map. That's been the overlaying topic for the past few playtests, that it's too big. Actually now that I think of it, it might not be too big, but it feels big to the players because the height is immense to them and can barely find each other. Maybe I could explore my tunneling idea I had where there were 4 tunnels that each player goes through to get to the main play area.
 
 # Log Date: 10/28/2020
-Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart. I also manipulated some of the lighting to emphasize dangerous areas such as the lava having a sharply dark and ominous.
+Lighting is hard apparently. Every time I added a light, I had to add another one because the new light casted a shadow, and the new light I added couldn't fill up the shadow! Textures are done though. I put it to where players can tell each major area apart. I also manipulated some of the lighting to emphasize dangerous areas such as the lava having a sharply dark and ominous glow to it by having no lights around it but have lights on it so the players can obviously see it.
+
 ![ominous](https://user-images.githubusercontent.com/55363044/97791669-e70d6a00-1ba2-11eb-8f88-435d051c0d75.png)
 
 # Log Date: 10/29/2020
-I removed some lighting that was blocked by the brushes and overall finished the lighting finally. The playtests started to get the 
+I removed some lighting that was blocked by the brushes and overall finished the lighting finally. The playtests started to get common ideas with the play area being smaller along with difficult to reach items, which I was able to fix by adding lava at the bottom. One of the comments were about an area that they couldn't get out of, so I got rid of it entirely. Another mentioned the ability to clip through walls, which I found out was a placement issue and fixed how they linked up with the platform. All of the feedback was really constructive and useful to have. Even if I couldn't incorporate all of them in, I was still able to grasp the issues that stuck out to me the most. As a result, I'll keep them in mind for any other maps I make that fall into this predicament again.
 
 # Log Date: 10/30/2020
 I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it. If I wanted to change any more of the map, I'd explore more on the lighting and restructuring the map to not encompass a giant block, but some irregular shape the that fixes up the size issue. I could have multiple sections of the map spread out from each other and connected by teleporters.
+
 ![Preview](https://user-images.githubusercontent.com/55363044/97816630-13d18800-1c5c-11eb-8059-44374943ff32.png)
 
 https://youtu.be/eoJuWwsxaw4
