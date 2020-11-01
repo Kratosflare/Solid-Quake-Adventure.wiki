@@ -53,6 +53,7 @@ Lighting is hard apparently. Every time I added a light, I had to add another on
 I removed some lighting that was blocked by the brushes and overall finished the lighting finally. The playtests started to get the 
 
 # Log Date: 10/30/2020
-I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it.
-Video
+I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it. If I wanted to change any more of the map, I'd explore more on the lighting and restructuring the map to not encompass a giant block, but some irregular shape the that fixes up the size issue. I could have multiple sections of the map spread out from each other and connected by teleporters.
+![Preview](https://user-images.githubusercontent.com/55363044/97816630-13d18800-1c5c-11eb-8059-44374943ff32.png)
+
 https://youtu.be/eoJuWwsxaw4
