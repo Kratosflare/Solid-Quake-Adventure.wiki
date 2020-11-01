@@ -51,10 +51,14 @@ Lighting is hard apparently. Every time I added a light, I had to add another on
 ![ominous](https://user-images.githubusercontent.com/55363044/97791669-e70d6a00-1ba2-11eb-8f88-435d051c0d75.png)
 
 # Log Date: 10/29/2020
-I removed some lighting that was blocked by the brushes and overall finished the lighting finally. The playtests started to get common ideas with the play area being smaller along with difficult to reach items, which I was able to fix by adding lava at the bottom. One of the comments were about an area that they couldn't get out of, so I got rid of it entirely. Another mentioned the ability to clip through walls, which I found out was a placement issue and fixed how they linked up with the platform. All of the feedback was really constructive and useful to have. Even if I couldn't incorporate all of them in, I was still able to grasp the issues that stuck out to me the most. As a result, I'll keep them in mind for any other maps I make that fall into this predicament again.
+I removed some lighting that was blocked by the brushes and overall finished the lighting finally. The playtests started to get common ideas with the play area being smaller along with difficult to reach items, which I was able to fix by adding lava at the bottom. One of the comments were about an area that they couldn't get out of, so I got rid of it entirely. Another mentioned the ability to clip through walls, which I found out was a placement issue and fixed how they linked up with the platform. The platforms in general were really nice according to the playtests and has room for improvement in the future.
+
+![Feedback](https://user-images.githubusercontent.com/55363044/97818663-40d86780-1c69-11eb-9b36-b4a29afdd3b0.png)
+
+All of the feedback was really constructive and useful to have. Even if I couldn't incorporate all of them in, I was still able to grasp the issues that stuck out to me the most. As a result, I'll keep them in mind for any other maps I make that fall into this predicament again.
 
 # Log Date: 10/30/2020
-I have finally completed my video walkthrough for the map! That and the map lighting were the most difficult since the size required a lot of it. If I wanted to change any more of the map, I'd explore more on the lighting and restructuring the map to not encompass a giant block, but some irregular shape the that fixes up the size issue. I could have multiple sections of the map spread out from each other and connected by teleporters.
+I have finally completed my video walkthrough for the map! This and the map lighting were the most difficult since the size required a lot of it. If I wanted to change any more of the map, I'd explore more on the lighting and restructuring the map to not encompass a giant block, but some irregular shape the that fixes up the size issue. I could have multiple sections of the map spread out from each other and connected by teleporters.
 
 ![Preview](https://user-images.githubusercontent.com/55363044/97816630-13d18800-1c5c-11eb-8059-44374943ff32.png)
 
